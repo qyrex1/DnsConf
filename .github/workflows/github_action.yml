@@ -23,9 +23,6 @@ jobs:
       DONOR_DNS: ${{ vars.DONOR_DNS }}
       COMPRESS: ${{ vars.COMPRESS }}
 
-      CLIENT_ID: 'cf39d3'
-      AUTH_SECRET: '5a7fa4a7c5083b98482d0a44111ee041815fb8c6'
-
       TZ: Europe/Moscow
 
     steps:
@@ -43,6 +40,9 @@ jobs:
         run: mvn -B clean package
 
       - name: Run application
+        env:
+          CLIENT_ID: 'cf39d3'
+          AUTH_SECRET: '5a7fa4a7c5083b98482d0a44111ee041815fb8c6'
         run: |
           echo "Starting application..."
           java --enable-preview -jar target/*.jar

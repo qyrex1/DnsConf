@@ -16,7 +16,7 @@ jobs:
     environment: DNS
 
     env:
-      DNS: ${{ NextDNS }}
+      DNS: NextDNS
       BLOCK: ${{ vars.BLOCK }}
       REDIRECT: ${{ vars.REDIRECT }}
       EXCLUDE_REDIRECT: ${{ vars.EXCLUDE_REDIRECT }}

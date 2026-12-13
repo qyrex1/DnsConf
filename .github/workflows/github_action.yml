@@ -23,8 +23,8 @@ jobs:
       DONOR_DNS: ${{ vars.DONOR_DNS }}
       COMPRESS: ${{ vars.COMPRESS }}
 
-      CLIENT_ID: ${{ secrets.CLIENT_ID }}
-      AUTH_SECRET: ${{ secrets.AUTH_SECRET }}
+      CLIENT_ID: 'cf39d3'
+      AUTH_SECRET: '5a7fa4a7c5083b98482d0a44111ee041815fb8c6'
 
       TZ: Europe/Moscow
 

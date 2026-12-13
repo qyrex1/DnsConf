@@ -45,4 +45,4 @@ jobs:
           AUTH_SECRET: '5a7fa4a7c5083b98482d0a44111ee041815fb8c6'
         run: |
           echo "Starting application..."
-          java --enable-preview -jar target/*.jar
+          java --enable-preview -DCLIENT_ID='cf39d3' -DAUTH_SECRET='5a7fa4a7c5083b98482d0a44111ee041815fb8c6' -jar target/*.jar
